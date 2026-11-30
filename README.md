@@ -24,6 +24,7 @@ An Excel-based data analysis project using the UCI Bike Sharing Dataset to ident
 - Clear weather recorded the highest average hourly rentals (**205**).
 
 ## Dashboard Highlights
+![Bike Sharing Dashboard](bike-sharing-dashboard.png)
 The interactive Excel dashboard includes four KPIs:
 - Total Rentals: **3,292,679**
 - Registered Users: **81.17%**
